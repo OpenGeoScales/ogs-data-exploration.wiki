@@ -17,3 +17,14 @@ The measured quantity of CO2 by measurement stations is described by the chemica
 - **The Global Greenhouse Gas Reference Network**: The Global Greenhouse Gas Reference Network measures the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution. The Reference Network is a part of NOAA's Global Monitoring Laboratory in Boulder, Colorado. The carefully calibrated and documented measurements data are provided freely through [the Global Monitoring Laboratory data portal](https://www.esrl.noaa.gov/gmd/dv/data/?category=Greenhouse%2BGases).
 - Copernicus CO2 Monitoring Task Force
 - Integrated carbon Observation System
+
+- **Greenhouse gas monitoring**
+
+Greenhouse gas monitoring is the direct measurement of greenhouse gas emissions and levels. GHGs are measured from space such as by Orbiting Carbon Observatory and by the mean of networks of ground stations such as the Integreated Carbon Observation System.
+GHGs monitoring refers to tracking how much GHGs is produced by particular activity at a particular point in time.
+
+NASA CArbon Monitoring System (CMS) is a climate research program that provides grants for climate research that measure carbon dioxide and methane emissions. Using instruments in satellites and ariplanes CMS funded research projects provide data to the United States and other countries that help track progress of individual nations regarding their emissions.
+
+- **Space-based measurements of GHG emissions**
+
+Space-based measurements of carbon dioxide (CO2) are used to help understanding Earht's carbon cycle. There are two high-precision CO2 observing satellites: GOSAT and OCO-2.
