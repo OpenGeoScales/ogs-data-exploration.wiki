@@ -21,7 +21,7 @@ Carbon Dioxide Information Analysis Center (CDIAC) | The Carbon Dioxide Informat
 
 # French scale
 
-Data provider | Description | Geoscale | Data sources | Access |
----|---------|---|---| ---| 
+Data provider | Description | Geoscale | Data sources | Access |Repo Link | Responsible |
+---|---------|---|---| ---| ---| ---| 
 Agence De l'Environnement Et de la Maitrise de l'Energie (ADEME) | In France, ADEME provides GHG accounting framework, called Bilan Carbone, for collecting and compiling emissions inventories from organizations and territories. | `City scale`| `ADEME` | [Get data](https://www.data.gouv.fr/fr/datasets/bilans-demissions-de-ges-publies-sur-le-site-de-lademe-1/)|[OGS Repo](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/data/ghg-emissions/ademe) | `Saif` |
 Technical Reference for Air Pollution and Climate Change (CITEPA) | Citepa officially estimates greenhouse gas and air polluant emissions each year on behalf of the French Ministry of the Environment. | `Country scale`<br /> `City scale`| `Citepa` | [Get data](https://www.citepa.org/fr/telechargements/) |[OGS Repo](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/data/ghg-emissions/citepa) | `David` |
