@@ -14,6 +14,11 @@ Scope 2 covers indirect GHG emissions from consumption of purchased electricity,
 
 Scope 3 covers other indirect emissions produced from sources outside of the organizational boundaries of the reporting entity but are necessary for its activity. For example: extraction and production of purchased materials and fuels, transport-related activities in vehicles not owned or controlled by the reporting entity, electricity-related activities (e.g. transmission and distribution (T&D) losses) not covered in Scope 2, outsourced activities, waste disposal, etc. Scope 3 emissions (also known as value chain emissions) often represent the largest source of greenhouse gas emissions and in some cases can account for up to 90% of the total carbon impact.
 
+
+
+![Emissions scopes](https://github.com/OpenGeoScales/CarbonData/blob/main/docs/images/scope_emissions.png?raw=true)
+[schemas source](https://www.ghgprotocol.org/sites/default/files/ghgp/standards/Scope3_Calculation_Guidance_0.pdf)
+
 # References
 
 - [ADEME - Bilan GES Organisation](https://www.bilans-ges.ademe.fr/fr/accueil/contenu/index/page/bilan%2Bges%2Borganisation/siGras/1)
