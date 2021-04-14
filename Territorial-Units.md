@@ -1,7 +1,7 @@
 # What is a territorial unit?
 
 It is a subdivision of country.
-Territorial units come in extremely various size, shapes and political weight, thus making cross-national comparaison hard (For example, are Indian states and German landers equivalent territorial units ? Could one comprae state C02 emmission with lander emmission ?).
+Territorial units come in extremely various size, shapes and political weight, thus making cross-national comparaison hard (For example, are Indian states and German landers equivalent territorial units ? Could one comprae state CO2 emmission with lander emmission ?).
 They also tend to change over time (2014 Frech regions redrawn, 2011 Soudan and South Sudan split, etc.) wich makes historical comparission even harder, if not impossible.
 
 If possible, one should prefer using non-territorialize data (like a grid) and agregate it by one's territorial unit frame of choice instead of using data already aggregated by territory, as it prevents aggregation errors and eases historical and cross-border comparassion.
