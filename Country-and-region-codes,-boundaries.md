@@ -11,5 +11,13 @@ For example, the point for France is:
 * longitude: 2,2137
 * POINT(2.213749 46.227638)	
 
+# Country boundaries
+
+[GeoBoundaries](https://www.geoboundaries.org/downloadCGAZ.html) is a open, free and up-to-date database of political administrative boundaries.
+
+Countries are divided into up to 6 sub-divisions, form ADM0 to ADM5. ADM0 is countries' political borders. ADM1 is the 1st sub-division within the country (French regions, American states, etc.), and so on until the 6th sub-divison (if it exist).
+
+The number of sub-division depends on each country adiministrative structuration. Sub-divisions within the same ADM are not guaranteed to be socio-economically, demographically nor politically equal as explain [here](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Territorial-Units)
+
 # Source:
 [https://data.world/vizwiz/country-region-codes/workspace/file?filename=CountryCodes.xlsx](https://data.world/vizwiz/country-region-codes/workspace/file?filename=CountryCodes.xlsx)
