@@ -19,7 +19,7 @@ Countries are divided into up to 6 sub-divisions, form ADM0 to ADM5. ADM0 is cou
 
 ADM0 files are provided with ISO 3166-1 alpha-3. There's no ISO code for sud-divisions within countries.
 
-The number of sub-division depends on each country adiministrative structuration. Sub-divisions within the same ADM are not guaranteed to be socio-economically, demographically nor politically equal as explain [here](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Territorial-Units)
+The number of sub-division depends on each country adiministrative structuration. Sub-divisions of 2 different countries within the same ADM are not guaranteed to be socio-economically, demographically nor politically equivalent as explain [here](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Territorial-Units)
 
 # Source:
 [https://data.world/vizwiz/country-region-codes/workspace/file?filename=CountryCodes.xlsx](https://data.world/vizwiz/country-region-codes/workspace/file?filename=CountryCodes.xlsx)
