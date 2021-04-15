@@ -12,8 +12,8 @@ If possible, one should prefer using non-territorialize data (like a grid) and a
 The NUTS classification (Nomenclature of territorial units for statistics) is a hierarchical system for dividing up the economic territory of the EU and the UK for the purpose of collection, development and harmonisation of European regional statistics and for cross-border socio-economic analyses.
 
 It uses already existing territorial units (French regions and departements, German landers, Romanian Counties, Belgium provinces, etc.) and groups them into 3 nomenclatures, so that each territorial unit is socio-economically and demographically equivalent to every other one.
-Full list is available [here](https://en.wikipedia.org/wiki/Nomenclature_of_Territorial_Units_for_Statistics).
-[GIS files](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts)
+Full list is available [here](https://en.wikipedia.org/wiki/Nomenclature_of_Territorial_Units_for_Statistics), and
+[GIS files here](https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts)
 
 # References
 
