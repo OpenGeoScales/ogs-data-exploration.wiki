@@ -8,8 +8,13 @@ models that explicitly include physical processes resulting in forcing and respo
 
 Metrics can be given in absolute terms (e.g., K kg–1) or in relative terms by normalizing to a reference gas — usually CO2. To transform the
 effects of different emissions to a common scale — often called ‘CO2 equivalent emissions’—the emission (Ei) of component i can be multiplied with the adopted normalized metric (Mi): Mi × Ei = CO2-eqi.
+Ideally, the climate effects of the calculated CO2 equivalent emissions should be the same regardless of the mix of components emitted. 
+However, different components have different physical properties, and a metric that establishes equivalence with regard to one effect cannot
+guarantee equivalence with regard to other effects and over extended time periods, for example, Lauder et al. (2013), O’Neill (2000), Smith and Wigley (2000), Fuglestvedt et al. (2003).
 
 Metrics can include physical metrics as well as more comprehensive metrics that account for both physical and economic dimensions.
+
+The need to define a standard metric for different gas leads to the introduction of the Global Warming Potential (GWP). _(in french : Pouvoir de réchauffement Global / PRG)._
 
 
 [Source : IPCC - WG1AR5 - Chapter 8 Anthropogenic and Natural Radiative Forcing (2018)](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)
