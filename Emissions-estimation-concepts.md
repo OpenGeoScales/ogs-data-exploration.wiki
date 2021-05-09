@@ -16,6 +16,7 @@ Metrics can include physical metrics as well as more comprehensive metrics that 
 
 The need to define a standard metric for different gas leads to the introduction of the Global Warming Potential (GWP). _(in french : Pouvoir de réchauffement Global / PRG)._
 
+
 # Choices Required When Using Emission Metrics
 * **Time frames**: One can apply a backward-looking (i.e., historical) or a forward-looking perspective on the responses to emissions. In the forward-looking case one may use pulses of emissions, sustained emissions or emission scenarios. All choices of emission perturbations are somewhat artificial and idealized, and different choices serve different purposes. One may use the level (e.g., degrees Celsius) or rate of change (e.g., degrees Celsius per decade). Furthermore, the effects of emissions may be estimated at a particular time or be integrated over time up to a chosen time horizon. Alternatively, discounting of future effects may be introduced (i.e., a weighting of effects over time).
 * **Type of effect or end-point**: Radiative forcing, temperature change or sea level change, for example, could be examined. Metrics may also include eco/biological or socioeconomic damages. The choice of climate impact parameters is related to which aspects of climate change are considered relevant for interpretation of ‘dangerous anthropogenic interference with the climate system’ (UNFCCC Article 2).
@@ -24,5 +25,6 @@ The need to define a standard metric for different gas leads to the introduction
 **Bottom line :**
 Some of the choices involved in metrics are scientific (e.g., type of model, and how processes are included or parameterized in the models). Choices of time frames and climate impact are policy-related and cannot be based on science alone, but scientific studies can be used to analyse different approaches and policy choices.
 
+[See the folowing article to deep dive into the GWP](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Global-Warming-Potential-(GWP))
 
 [Source : IPCC - WG1AR5 - Chapter 8 Anthropogenic and Natural Radiative Forcing (2018)](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)
