@@ -6,8 +6,8 @@ It is crutial to identify proper activities referential in order to compare on d
 
 [Source : Robbie M. Andrew - A comparison of estimates of global carbon dioxide emissions from fossil carbon sources (2020) ](https://essd.copernicus.org/articles/12/1437/2020/)
 
-SEEA Framework:
-https://seea.un.org/ecosystem-accounting
+SEEA Framework ([link to the central framework](https://seea.un.org/sites/seea.un.org/files/seea_cf_final_en.pdf)):
+
 The SEEA Central Framework is an international statistical standard for measuring the environment and its relationship with the economy. The Central Framework covers measurement in three main areas:
 
 * Environmental flows. The flows of natural inputs, products and residuals between the environment and the economy, and within the economy, both in physical and monetary terms. 
