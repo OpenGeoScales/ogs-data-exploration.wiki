@@ -16,6 +16,8 @@ Metrics can include physical metrics as well as more comprehensive metrics that 
 
 The need to define a standard metric for different gas leads to the introduction of the Global Warming Potential (GWP). _(in french : Pouvoir de réchauffement Global / PRG)._
 
+![Emissions estimations concept](https://github.com/OpenGeoScales/Management/blob/main/images/2021_05_Emissionsestimation.png)
+
 
 # Choices Required When Using Emission Metrics
 * **Time frames**: One can apply a backward-looking (i.e., historical) or a forward-looking perspective on the responses to emissions. In the forward-looking case one may use pulses of emissions, sustained emissions or emission scenarios. All choices of emission perturbations are somewhat artificial and idealized, and different choices serve different purposes. One may use the level (e.g., degrees Celsius) or rate of change (e.g., degrees Celsius per decade). Furthermore, the effects of emissions may be estimated at a particular time or be integrated over time up to a chosen time horizon. Alternatively, discounting of future effects may be introduced (i.e., a weighting of effects over time).
