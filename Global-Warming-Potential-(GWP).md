@@ -28,4 +28,4 @@ The choice of time horizon is a value judgement because it depends on the relati
 For some gases the variation in GWP with time horizon mainly reflects properties of the reference gas, not the gas for which the GWP is calculated.
 The GWP for NTCFs decreases with increasing time horizon, as GWP is defined with the integrated RF of CO2 in the denominator. As shown below, after about five decades the development in the GWP for CH4 is almost entirely determined by CO2. However, for longlived gases (e.g., SF6) the development in GWP is controlled by both the increasing integrals of RF from the long-lived gas and CO2.
 
-(image of GWP)
+![GWP](https://github.com/OpenGeoScales/Management/blob/main/images/2021_05_GWP.png)
